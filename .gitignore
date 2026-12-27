@@ -1,0 +1,17 @@
+# Raw market data are never committed (Binance Vision, CC BY-NC-SA 4.0; download with scripts/download.py)
+data/
+*.zip
+*.zip.CHECKSUM
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Exploratory replay: order logs and order tables are regenerable and large
+outputs/exploratory/order_log/
+outputs/exploratory/orders/
+
+# Full case replays contain raw book records; only the *_summary.md files are committed
+outputs/exploratory/cases/*.csv
+outputs/exploratory/cases/*_case.json
+outputs/exploratory/cases/*_case.md

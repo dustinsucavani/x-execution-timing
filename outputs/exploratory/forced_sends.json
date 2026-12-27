@@ -1,0 +1,20 @@
+{
+ "immediate": {
+  "orders": 679536,
+  "share": 0.1197473016432442,
+  "mean_saving_tick": 0.0,
+  "share_of_total_saving": 0.0
+ },
+ "earlier_signal": {
+  "orders": 3980034,
+  "share": 0.7013584739415833,
+  "mean_saving_tick": 0.2435029449497165,
+  "share_of_total_saving": 0.5398232060201302
+ },
+ "last_step": {
+  "orders": 1015180,
+  "share": 0.17889422441517247,
+  "mean_saving_tick": 0.8138064185661656,
+  "share_of_total_saving": 0.46017679397986977
+ }
+}
